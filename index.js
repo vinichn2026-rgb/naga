@@ -173,11 +173,44 @@ const translations = {
   en: {
     "doc-title": "Nagalath Yatra | Premium South Indian Temple Tour & Pilgrimage Planner",
     "nav-circuits": "Sacred Circuits",
+    "nav-packages": "Yatra Packages",
     "nav-planner": "Yatra Planner",
     "nav-senior-care": "Senior Care",
     "nav-temple-guide": "Temple Guide",
     "nav-faqs": "FAQs",
     "nav-plan-now": "Plan Now",
+    "sec-packages-sub": "Estimated Investment",
+    "sec-packages-title": "Approximate Yatra Packages",
+    "sec-packages-desc": "Explore our pricing models based on travel standard tiers. Note that final costs vary depending on custom routes, specific dates, and pooja bookings.",
+    "pkg-std-badge": "Comfort Value",
+    "pkg-std-title": "Standard Yatra",
+    "pkg-std-price": "3,500",
+    "pkg-period": "/ day / pilgrim",
+    "pkg-std-desc": "A peaceful, well-planned spiritual tour offering essential comfort and clean accommodations.",
+    "pkg-f-hotel-3": "3-Star Clean Hotels (AC)",
+    "pkg-f-car-sedan": "AC Sedan (Dzire/Etios)",
+    "pkg-f-food-std": "Pure Veg Breakfast & Dinner",
+    "pkg-f-ticket-std": "General Temple Entry Assistance",
+    "pkg-f-support-24": "24/7 Remote Travel Support",
+    "pkg-btn-select": "Select Package",
+    "pkg-prem-badge": "Most Popular",
+    "pkg-prem-title": "Premium Yatra",
+    "pkg-prem-price": "5,500",
+    "pkg-prem-desc": "Highly recommended for senior citizens, offering elevated vehicle sizes and premium services.",
+    "pkg-f-hotel-4": "4-Star / Elite Heritage Hotels",
+    "pkg-f-car-suv": "AC Innova Crysta (Comfy Ride)",
+    "pkg-f-food-prem": "Satvik Veg Breakfast, Lunch, Dinner",
+    "pkg-f-senior-priority": "Senior Citizen Queue & Entry Support",
+    "pkg-f-driver-guide": "Experienced Driver-cum-Guide",
+    "pkg-lux-badge": "Ultimate Devotion",
+    "pkg-lux-title": "Luxury VIP Yatra",
+    "pkg-lux-price": "8,500",
+    "pkg-lux-desc": "Exclusive spiritual treatment with 5-star heritage stays, VIP entries, and dedicated helpers.",
+    "pkg-f-hotel-5": "5-Star Luxury Resorts / Palaces",
+    "pkg-f-car-luxury": "Premium SUV / Luxury Coach",
+    "pkg-f-food-diet": "Diet-specific Satvik Gourmet Meals",
+    "pkg-f-vip-darshan": "VIP Quick-Entry & Pre-booked Pujas",
+    "pkg-f-personal-helper": "Dedicated Personal Helper Escort",
     "hero-badge": "Divine Pilgrimage Services",
     "hero-title": "Embark on a Divine Soul-Stirring Pilgrimage",
     "hero-subtitle": "Experience custom-crafted yatras through the sacred temples of South India. Tailored for families and designed with special care for senior citizens.",
@@ -423,11 +456,44 @@ const translations = {
   ta: {
     "doc-title": "நகலத் யாத்ரா | தென்னிந்திய ஆன்மீகத் திருத்தலங்கள் சுற்றுலாத் திட்டமிடுபவர்",
     "nav-circuits": "புனித யாத்திரைகள்",
+    "nav-packages": "யாத்திரை கட்டணங்கள்",
     "nav-planner": "யாத்திரை திட்டமிடுபவர்",
     "nav-senior-care": "முதியோர் கவனிப்பு",
     "nav-temple-guide": "ஆலய வழிகாட்டி",
     "nav-faqs": "கேள்விகள்",
     "nav-plan-now": "திட்டமிடுக",
+    "sec-packages-sub": "மதிப்பிடப்பட்ட கட்டணம்",
+    "sec-packages-title": "தோராயமான யாத்திரை தொகுப்புகள்",
+    "sec-packages-desc": "பயண வசதி வாரியாக எங்களின் கட்டண விவரங்களை இங்கே பார்க்கலாம். இறுதி கட்டணம் உங்களின் தனிப்பட்ட வழித்தடம் மற்றும் பூஜைகளை பொறுத்தது.",
+    "pkg-std-badge": "அடிப்படை வசதி",
+    "pkg-std-title": "ஸ்டாண்டர்ட் யாத்திரை",
+    "pkg-std-price": "3,500",
+    "pkg-period": "/ நாள் / யாத்ரீகர்",
+    "pkg-std-desc": "அனைத்து அடிப்படை வசதிகளுடன் கூடிய நிம்மதியான ஆன்மீகப் பயணம்.",
+    "pkg-f-hotel-3": "3-ஸ்டார் ஏசி ஹோட்டல் தங்குமிடம்",
+    "pkg-f-car-sedan": "ஏசி செடான் கார் (டிசையர்/எட்டியோஸ்)",
+    "pkg-f-food-std": "சுத்தமான சைவ உணவு (காலை & இரவு)",
+    "pkg-f-ticket-std": "ஆலய தரிசன வழிகாட்டுதல்",
+    "pkg-f-support-24": "24/7 தொலைபேசி வழி உதவி",
+    "pkg-btn-select": "தேர்வு செய்க",
+    "pkg-prem-badge": "பெரும்பாலானோர் தேர்வு செய்வது",
+    "pkg-prem-title": "பிரீமியம் யாத்திரை",
+    "pkg-prem-price": "5,500",
+    "pkg-prem-desc": "முதியோர்களுக்கு மிகவும் ஏற்றது, சொகுசான வாகன வசதி மற்றும் சிறப்பு சேவைகள் கொண்டது.",
+    "pkg-f-hotel-4": "4-ஸ்டார் / பாரம்பரிய சொகுசு ஹோட்டல்கள்",
+    "pkg-f-car-suv": "ஏசி இன்னோவா கிரிஸ்டா (சொகுசு பயணம்)",
+    "pkg-f-food-prem": "சைவ உணவு (காலை, மதியம், இரவு)",
+    "pkg-f-senior-priority": "முதியோர்களுக்கான சிறப்பு வரிசை & தரிசன உதவி",
+    "pkg-f-driver-guide": "அனுபவம் வாய்ந்த வழிகாட்டி-ஓட்டுநர்",
+    "pkg-lux-badge": "முழுமையான ஆன்மீக அனுபவம்",
+    "pkg-lux-title": "லக்ஸரி வி.ஐ.பி யாத்திரை",
+    "pkg-lux-price": "8,500",
+    "pkg-lux-desc": "5-ஸ்டார் தங்குமிடம், வி.ஐ.பி தரிசனம் மற்றும் தனிப்பட்ட உதவியாளருடன் கூடிய பிரத்யேக ஆன்மீகப் பயணம்.",
+    "pkg-f-hotel-5": "5-ஸ்டார் சொகுசு விடுதிகள் / அரண்மனைகள்",
+    "pkg-f-car-luxury": "சொகுசு எஸ்.யு.வி வாகனம்",
+    "pkg-f-food-diet": "உடல்நலத்திற்கு ஏற்ற தனிப்பயனாக்கப்பட்ட சைவ உணவு",
+    "pkg-f-vip-darshan": "வி.ஐ.பி விரைவு தரிசனம் & சிறப்பு பூஜைகள்",
+    "pkg-f-personal-helper": "உடன் வரும் தனிப்பட்ட உதவியாளர்",
     "hero-badge": "ஆன்மீக யாத்திரை சேவைகள்",
     "hero-title": "ஆன்மா நனையும் தெய்வீக யாத்திரை பயணம்",
     "hero-subtitle": "தென்னிந்தியாவின் புனிதமான ஆலயங்களுக்கு தனிப்பயனாக்கப்பட்ட யாத்திரைகள். குடும்பங்களுக்காகவும் முதியோர்களின் வசதிக்காகவும் பிரத்யேகமாக வடிவமைக்கப்பட்டது.",
@@ -1662,6 +1728,7 @@ document.addEventListener("DOMContentLoaded", () => {
   initTheme();
   initMobileMenu();
   initLanguage(); // Initialise Multi-Language
+  initPackagesSelector(); // Package Selection Logic
   initPlannerWizard();
   initCircuitsFilter();
   initTempleTabs();
@@ -1704,6 +1771,21 @@ function updateThemeIcon(theme) {
       themeIcon.className = "fa-solid fa-sun";
     }
   }
+}
+
+// --- PACKAGES INTERACTIVE WIZARD LINK ---
+function initPackagesSelector() {
+  document.querySelectorAll(".select-package-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const tier = btn.getAttribute("data-tier");
+      const radio = document.querySelector(`input[name="travel-tier"][value="${tier}"]`);
+      if (radio) {
+        radio.checked = true;
+        // Trigger change event to update the planner wizard summary
+        radio.dispatchEvent(new Event("change", { bubbles: true }));
+      }
+    });
+  });
 }
 
 // --- MULTI-LANGUAGE SYSTEM (i18n) ---
