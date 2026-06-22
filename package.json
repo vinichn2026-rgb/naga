@@ -1,0 +1,24 @@
+{
+  "name": "nagalath-yatra",
+  "version": "1.0.0",
+  "description": "Premium South Indian temple tour and pilgrimage planner static website.",
+  "main": "index.html",
+  "scripts": {
+    "start": "vite",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "travel",
+    "pilgrimage",
+    "south-india",
+    "yatra",
+    "temple"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "vite": "^5.2.0"
+  }
+}
