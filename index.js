@@ -1675,7 +1675,7 @@ function initTheme() {
   const themeToggle = document.getElementById("theme-toggle");
   const htmlEl = document.documentElement;
 
-  const savedTheme = localStorage.getItem("yatra-theme") || "dark";
+  const savedTheme = localStorage.getItem("yatra-theme") || "light";
   htmlEl.setAttribute("data-theme", savedTheme);
   updateThemeIcon(savedTheme);
 
