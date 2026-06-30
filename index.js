@@ -1,5 +1,5 @@
 /* ==========================================================================
-   NAGALATH YATRA - CORE APP LOGIC & TRANSLATION ENGINE
+   NAGALATH DREAM VACATIONS - CORE APP LOGIC & TRANSLATION ENGINE
    ========================================================================== */
 
 // --- DETAILED ITINERARIES DATA IN MULTIPLE LANGUAGES ---
@@ -79,6 +79,54 @@ const circuitsItineraries = {
         { day: "Day 4", title: "Srisailam Mallikarjuna Swamy (Jyotirlinga & Shakti Peeth)", desc: "Visit Mallikarjuna Swamy Temple (one of the 12 Jyotirlingas) and Bhramaramba Devi Temple (one of the 18 Shakti Peeths). Take ropeway to Patala Ganga. Night stay in Srisailam." },
         { day: "Day 5", title: "Departure via Hyderabad", desc: "Morning drive down the hills to Hyderabad (approx 4 hours). Quick tour of Birla Mandir, then drop-off at Hyderabad RGIA Airport for departure." }
       ]
+    },
+    shirdi: {
+      title: "Shirdi Spiritual Tour (from Ramanathapuram)",
+      duration: "3 Days / 2 Nights",
+      states: "Maharashtra",
+      days: [
+        { day: "Day 1", title: "Departure & Arrival in Shirdi", desc: "Depart from Ramanathapuram. Travel to Shirdi and check-in to comfortable hotel accommodations. Evening visit to the holy Dwarkamai and Lendi Baug. Night stay in Shirdi." },
+        { day: "Day 2", title: "Sri Sai Baba Samadhi Temple & Core Rituals", desc: "Early morning VIP Priority Darshan at the Sri Sai Baba Samadhi Temple. Visit Chavadi, Dixit Wada Museum, and pay respects at the sacred Dhuni (eternal flame). Night stay in Shirdi." },
+        { day: "Day 3", title: "Final Prayers & Return Journey", desc: "Attend morning prayers. Check-out and transit back towards departure points. Return to Ramanathapuram with a lifetime of divine blessings." }
+      ]
+    },
+    amarnath: {
+      title: "Amarnath Yatra & Kashmir Devotional (from Chennai)",
+      duration: "7 Days / 6 Nights",
+      states: "Jammu & Kashmir",
+      pdf: "assets/Amarnath Package 6 Night 7 Days.pdf",
+      days: [
+        { day: "Day 1", title: "Arrival in Jammu & Transfer to Katra", desc: "Depart from Chennai airport @ 06:30 AM (report @ 04:30 AM). Transit via Delhi to Jammu airport, arriving @ 01:05 PM. Drive to Katra, check-in, dinner, and overnight stay." },
+        { day: "Day 2", title: "Mata Vaishno Devi Darshan", desc: "Early morning trek or optional helicopter ride to the holy shrine of Mata Vaishno Devi. Complete Darshan, return to Katra, and overnight stay at Katra." },
+        { day: "Day 3", title: "Srinagar Arrival & Local Sightseeing", desc: "Fly or drive to Srinagar. Check-in to hotel. Visit beautiful Mughal Gardens, Nishat, Shalimar, Chashmashahi, and Shankaracharya Temple. Enjoy a 1-hour Dal Lake Shikara ride." },
+        { day: "Day 4", title: "Holy Amarnath Cave Darshan (Baltal Route)", desc: "Proceed to Baltal and board helicopter to the sacred Amarnath Cave. Perform Darshan of the ice Lingam with priority pass (approx. 1 hour). Return to Baltal and transit back to Srinagar." },
+        { day: "Day 5", title: "Gulmarg Day Trip", desc: "Full day excursion to Gulmarg (Valley of Flowers). Enjoy nature walks, golf, pony rides, and the famous Gondola cable car ride (optional, own cost) to Apharwat peak." },
+        { day: "Day 6", title: "Pahalgam Excursion & Houseboat Stay", desc: "Drive to Pahalgam (Valley of Shepherds), enroute visiting Pampore saffron fields and the 1,000-year-old Awantipura temple ruins. Check-in at Dal Lake Houseboat for dinner and overnight stay." },
+        { day: "Day 7", title: "Departure from Srinagar", desc: "Breakfast, hotel checkout, and transfer to Srinagar airport. Return flight to Chennai via Bangalore." }
+      ]
+    },
+    kasi_ayodhya: {
+      title: "Ayodhya, Varanasi & BodhGaya Yatra (from Chennai)",
+      duration: "5 Days / 4 Nights",
+      states: "Uttar Pradesh & Bihar",
+      pdf: "assets/Kasi & ayodhya 4N 5D MAA TO PAT 2026.pdf",
+      days: [
+        { day: "Day 1", title: "Patna Arrival & Bodhgaya Transit", desc: "Fly from Chennai to Patna. Pick up from Patna airport and drive to Bodhgaya (approx. 5 hours). Check-in, visit Bodhgaya temples (Mahabodhi temple), and overnight stay in Bodhgaya." },
+        { day: "Day 2", title: "Gaya Rites & Varanasi Transit", desc: "Early morning (04:00 AM) visit to Vishnu Temple in Gaya for Pind Danam ancestral rites. After breakfast, check-out and drive to Varanasi (8 hours). Witness the magnificent evening Ganga Aarti at the ghats." },
+        { day: "Day 3", title: "Sacred Temples of Kashi & Sarnath", desc: "Early morning visit to Kashi Vishwanath, Annapurna, and Vishalakshi temples. Afternoon visit to Durga Temple, Tulsi Manas, Sankat Mochan Hanuman Temple, and Sarnath (where Buddha preached his first sermon)." },
+        { day: "Day 4", title: "Triveni Sangam Bath & Ayodhya Yatra", desc: "Early morning Ganga bathing. Visit Kaal Bhairav temple. Drive to Allahabad (Prayagraj) for holy bath at Triveni Sangam (confluence of Ganga, Yamuna, Saraswati) and Mangalya Pooja. Evening drive to Ayodhya." },
+        { day: "Day 5", title: "Ayodhya Sightseeing & Departure", desc: "Morning bath in Sarayu River. Visit Ram Janmabhoomi Temple, Hanuman Garhi, Sita Rasoi, and Dashrath Mahal. Drive to Lucknow airport for return flight to Chennai." }
+      ]
+    },
+    shirdi_flight: {
+      title: "Shirdi Quick Flight Yatra (from Chennai)",
+      duration: "2 Days / 1 Night",
+      states: "Maharashtra",
+      pdf: "assets/Shirdi 1N 2D.pdf",
+      days: [
+        { day: "Day 1", title: "Flight to Shirdi & Sai Baba Darshan", desc: "Board morning flight from Chennai to Shirdi. On arrival, transfer to hotel. Proceed for Sai Baba VIP Darshan, and visit Dwarkamai, Chavadi, Lendi Baug, and Dixit Wada Museum. Overnight stay in Shirdi." },
+        { day: "Day 2", title: "Morning Darshan, Shopping & Return", desc: "Attend early morning Sai Baba Darshan. Enjoy breakfast, check-out, and spend time shopping. Transfer to Shirdi airport for return flight back to Chennai." }
+      ]
     }
   },
   ta: {
@@ -154,7 +202,55 @@ const circuitsItineraries = {
         { day: "நாள் 2", title: "திருமலை பாலாஜி தரிசனம் (வி.ஐ.பி விரைவு தரிசனம்)", desc: "ஏழுமலையான் வி.ஐ.பி விரைவு தரிசனம். லட்டு பிரசாதம் பெற்று காளஹஸ்தி இராகு-கேது கோயில் தரிசனம். திருப்பதியில் தங்குதல்." },
         { day: "நாள் 3", title: "நல்லமலா காடுகள் வழியாக ஸ்ரீசைலம் பயணம்", desc: "திருப்பதியிலிருந்து ஸ்ரீசைலம் மலைப்பாதையில் அடர்ந்த காடுகள் வழியாக 8 மணிநேர பயணம். ஸ்ரீசைலம் அடைதல்." },
         { day: "நாள் 4", title: "ஸ்ரீசைலம் மல்லிகார்ஜுன சுவாமி ஜோதிர்லிங்கம்", desc: "மல்லிகார்ஜுனர் ஜோதிர்லிங்கம் மற்றும் பிரமராம்பாள் சக்தி பீடம் தரிசனம். பாதாள கங்கையில் நீராடுதல்." },
-        { day: "நாள் 5", title: "ஹைதராபாத் வழியாக புறப்பாடு", desc: "ஹைதராபாத் வந்து பிர்லா மந்திர் தரிசனம் முடித்து, ஹைதராபாத் விமான நிலையத்திலிருந்து திரும்புதல்." }
+        { day: "நாள் 5", title: "ஹைதராபாத் வழியாக புறப்பாடு", desc: "ஹைதരാബാத் வந்து பிர்லா மந்திர் தரிசனம் முடித்து, ஹைதராபாத் விமான நிலையத்திலிருந்து திரும்புதல்." }
+      ]
+    },
+    shirdi: {
+      title: "ஷீரடி ஆன்மீக யாத்திரை (இராமநாதபுரத்திலிருந்து)",
+      duration: "3 நாட்கள் / 2 இரவுகள்",
+      states: "மகாராஷ்டிரா",
+      days: [
+        { day: "நாள் 1", title: "புறப்பாடு & ஷீரடி வந்தடைதல்", desc: "இராமநாதபுரத்திலிருந்து புறப்பட்டு, ஷீரடி வந்தடைந்து ஹோட்டலில் தங்குதல். மாலையில் துவாரகாமாய் மற்றும் லெண்டி பாக் தரிசனம்." },
+        { day: "நாள் 2", title: "ஸ்ரீ சாய் பாபா சமாதி மந்திர் & முக்கிய வழிபாடுகள்", desc: "அதிகாலை ஸ்ரீ சாய் பாபா சமாதி மந்திரில் வி.ஐ.பி விரைவு தரிசனம். சாவடி, தீட்சித் வாடா அருங்காட்சியகம் மற்றும் புனித துனி (அக்னி குண்டம்) தரிசனம்." },
+        { day: "நாள் 3", title: "இறுதி வழிபாடுகள் & திரும்பும் பயணம்", desc: "காலை வழிபாடுகளை முடித்துக் கொண்டு இராமநாதபுரம் நோக்கி திரும்புதல். சாய் பாபாவின் அருள் ஆசிகளுடன் பயணம் நிறைவடைதல்." }
+      ]
+    },
+    amarnath: {
+      title: "அமர்நாத் யாத்திரை & காஷ்மீர் ஆன்மீகத் திருத்தலங்கள் (சென்னையிலிருந்து)",
+      duration: "7 நாட்கள் / 6 இரவுகள்",
+      states: "ஜம்மு & காஷ்மீர்",
+      pdf: "assets/Amarnath Package 6 Night 7 Days.pdf",
+      days: [
+        { day: "நாள் 1", title: "ஜம்மு வருகை & கத்ரா பயணம்", desc: "காலை 04:30 மணிக்கு சென்னை விமான நிலையம் வந்து, 06:30 விமானத்தில் டெல்லி வழியாக மதியம் 01:05 மணிக்கு ஜம்மு வந்தடைதல். கத்ரா ஹோட்டலில் தங்குதல்." },
+        { day: "நாள் 2", title: "மாதா வைஷ்ணோ தேவி தரிசனம்", desc: "அதிகாலை எழுந்து மாதா வைஷ்ணோ தேவி கோயிலுக்கு ஹெலிகாப்டர் (சொந்த செலவில்) அல்லது நடைபயணமாக சென்று தரிசனம் செய்தல்." },
+        { day: "நாள் 3", title: "ஸ்ரீநகர் வருகை & உள்ளூர் தரிசனம்", desc: "ஸ்ரீநகர் வந்தடைந்து முகலாய தோட்டங்கள், நிஷாத் பூங்கா, ஷாலிமார் மற்றும் சங்கராச்சாரியார் கோயில் தரிசனம். தால் ஏரியில் 1 மணிநேரம் சிகாரா படகு சவாரி செய்தல்." },
+        { day: "நாள் 4", title: "அமர்நாத் குகை தரிசனம் (ஹெலிகாப்டர் மூலம்)", desc: "பால்தாலில் இருந்து ஹெலிகாப்டர் மூலம் அமர்நாத் பனிலிங்க குகைக்கு சென்று சிறப்பு வி.ஐ.பி தரிசனம் செய்தல். மீண்டும் ஸ்ரீநகர் திரும்புதல்." },
+        { day: "நாள் 5", title: "குல்மார்க் ஒரு நாள் சுற்றுலா", desc: "குல்மார்க் சென்று இயற்கை எழில் கொஞ்சும் பகுதிகளை கண்டு மகிழ்தல். கோண்டோலா கேபிள் கார் சவாரி (சொந்த செலவில்) செய்தல்." },
+        { day: "நாள் 6", title: "பஹல்காம் சுற்றுலா & ஹவுஸ்போட் தங்குதல்", desc: "பஹல்காம் பயணம். குங்குமப்பூ வயல்கள் மற்றும் 1000 ஆண்டுகள் பழமையான அவந்திபுரா கோயில் இடிபாடுகளைப் பார்த்தல். தால் ஏரி ஹவுஸ்போட்டில் தங்குதல்." },
+        { day: "நாள் 7", title: "ஸ்ரீநகரிலிருந்து புறப்பாடு", desc: "காலை உணவு முடித்து, ஸ்ரீநகர் விமான நிலையத்திலிருந்து பெங்களூரு வழியாக சென்னை திரும்புதல்." }
+      ]
+    },
+    kasi_ayodhya: {
+      title: "அயோத்தி, வாரணாசி & கயா ஆன்மீக யாத்திரை (சென்னையிலிருந்து)",
+      duration: "5 நாட்கள் / 4 இரவுகள்",
+      states: "உத்தரபிரதேசம் & பீகார்",
+      pdf: "assets/Kasi & ayodhya 4N 5D MAA TO PAT 2026.pdf",
+      days: [
+        { day: "நாள் 1", title: "பாட்నా வருகை & புத்த கயா பயணம்", desc: "சென்னையிலிருந்து பாட்னா விமான நிலையம் வந்தடைந்து கயா பயணம். புத்த கயாவில் தங்குதல் மற்றும் மஹாபோதி கோயில் தரிசனம்." },
+        { day: "நாள் 2", title: "கயா பிண்ட தானம் & வாரணாசி பயணம்", desc: "அதிகாலை 4 மணிக்கு விష్ணு பாத கோயிலில் முன்னோர்களுக்கு பிண்ட தான சடங்குகளை செய்தல். வாரணாசி அடைந்து மாலை கங்கா ஆரத்தி தரிசனம்." },
+        { day: "நாள் 3", title: "காசி விஸ்வநாதர் & சாரநாத் தரிசனம்", desc: "காசி விஸ்வநாதர், அன்னபூரணி, விசாலாட்சி தரிசனம். மாலையில் துர்கை கோயில், அனுமன் கோயில் மற்றும் சாரநாத் புத்த ஸ்தூபி தரிசனம்." },
+        { day: "நாள் 4", title: "திரிவேணி சங்கமம் புனித நீராடல் & அயோத்தி", desc: "கங்கை நதியில் புனித நீராடல். அலகாபாத் திரிவேணி சங்கமத்தில் புனித நீராடி மங்கல்ய பூஜை செய்தல். மாலையில் அயோத்தி வந்தடைதல்." },
+        { day: "நாள் 5", title: "அயோத்தி ராமர் கோயில் தரிசனம் & புறப்பாடு", desc: "சரயு நதியில் நீராடி, அயோத்தி ராமர் கோயில், அனுமன் கடி, சீதா சமையலறை தரிசனம். லக்னோவிலிருந்து சென்னைக்கு விமானம் மூலம் திரும்புதல்." }
+      ]
+    },
+    shirdi_flight: {
+      title: "ஷீரடி விரைவு விமான யாத்திரை (சென்னையிலிருந்து)",
+      duration: "2 நாட்கள் / 1 இரவு",
+      states: "மகாராஷ்டிரா",
+      pdf: "assets/Shirdi 1N 2D.pdf",
+      days: [
+        { day: "நாள் 1", title: "ஷீரடி வருகை & சாய் பாபா தரிசனம்", desc: "சென்னையிலிருந்து ஷீரடிக்கு விமான பயணம். ஹோட்டலில் தங்கி, சாய் பாபா வி.ஐ.பி தரிசனம், துவாரகாமாய், சாவடி, லெண்டி பாக் தரிசனம்." },
+        { day: "நாள் 2", title: "காலை தரிசனம் & சென்னை திரும்புதல்", desc: "அதிகாலை சாய் பாபா தரிசனம் முடித்து, காலை உணவு மற்றும் ஷாப்பிங். ஷீரடி விமான நிலையத்திலிருந்து சென்னை திரும்புதல்." }
       ]
     }
   },
@@ -171,7 +267,7 @@ circuitsItineraries.hi = circuitsItineraries.en;
 // --- DYNAMIC DICTIONARY FOR i18n ---
 const translations = {
   en: {
-    "doc-title": "Nagalath Yatra | Premium South Indian Temple Tour & Pilgrimage Planner",
+    "doc-title": "Nagalath Dream Vacations | Premium South Indian Temple Tour & Pilgrimage Planner",
     "nav-circuits": "Sacred Circuits",
     "nav-packages": "Yatra Packages",
     "nav-planner": "Yatra Planner",
@@ -361,6 +457,39 @@ const translations = {
     "c6-hl1": "Tirumala Tirupati (VIP Quick Entry)",
     "c6-hl2": "Kalahasti (Rahu Ketu Parihara Kovil)",
     "c6-hl3": "Srisailam Jyotirlinga (Hills of Nallamala)",
+    "c7-badge": "Featured Tour",
+    "c7-name-img": "Shirdi Tour",
+    "c7-duration": "3 Days / 2 Nights",
+    "c7-title": "Shirdi Spiritual Tour",
+    "c7-summary": "Seek blessings of Sri Sai Baba. A special customized yatra departing from Ramanathapuram with priority darshan, comfortable stays, and complete care.",
+    "c7-hl1": "Departure from Ramanathapuram",
+    "c7-hl2": "Priority Darshan & Dhuni Visit",
+    "c7-hl3": "Hygienic Stay & Food Included",
+    "filter-north": "North India & National",
+    "c8-badge": "Himalayan Sacred",
+    "c8-name-img": "Amarnath Yatra",
+    "c8-duration": "7 Days / 6 Nights",
+    "c8-title": "Amarnath Yatra & Kashmir",
+    "c8-summary": "A divine Himalayan pilgrimage to the holy Amarnath Cave ice lingam, combined with Vaishno Devi Darshan and Srinagar sightseeing.",
+    "c8-hl1": "Vaishno Devi Temple Darshan",
+    "c8-hl2": "Amarnath Cave VIP Helicopter Entry",
+    "c8-hl3": "Houseboat Stay & Gulmarg Tour",
+    "c9-badge": "Heritage Pilgrimage",
+    "c9-name-img": "Kasi & Ayodhya",
+    "c9-duration": "5 Days / 4 Nights",
+    "c9-title": "Ayodhya, Kasi & Bodhgaya Yatra",
+    "c9-summary": "Embark on a sacred journey covering Lord Rama's birthplace in Ayodhya, the ancient ghats of Varanasi, and the holy site of Gaya.",
+    "c9-hl1": "Kashi Vishwanath & Ganga Aarti",
+    "c9-hl2": "Ayodhya Ram Mandir Darshan",
+    "c9-hl3": "Gaya Pind Danam Ancestral Rites",
+    "c10-badge": "Flight Package",
+    "c10-name-img": "Shirdi Flight Tour",
+    "c10-duration": "2 Days / 1 Night",
+    "c10-title": "Shirdi Quick Flight Yatra",
+    "c10-summary": "A convenient and quick flight package from Chennai to seek blessings of Sri Sai Baba at Shirdi with premium accommodation.",
+    "c10-hl1": "Two-Way Flight Tickets Included",
+    "c10-hl2": "VIP Darshan at Sai Baba Temple",
+    "c10-hl3": "Clean Stays & AC Transfers",
     "btn-view-itinerary": "View Itinerary",
     "btn-book-circuit": "Book Circuit",
     "sec-senior-sub": "Dedicated Care Initiative",
@@ -426,7 +555,7 @@ const translations = {
     "portal-booked": "Pre-booked",
     "sec-test-sub": "Heartwarming Experiences",
     "sec-test-title": "What Devotees Say",
-    "test-q1": "\"We sent our elderly parents (aged 74 and 68) on the Navagraha Temple Yatra. We were extremely anxious about their safety and food. Nagalath Yatra was a blessing! The driver was like a son, assisting them up temple steps, and the hotels were spotless and next to the temples. Truly commendable service!\"",
+    "test-q1": "\"We sent our elderly parents (aged 74 and 68) on the Navagraha Temple Yatra. We were extremely anxious about their safety and food. Nagalath Dream Vacations was a blessing! The driver was like a son, assisting them up temple steps, and the hotels were spotless and next to the temples. Truly commendable service!\"",
     "test-auth1": "Bengaluru (Parents traveled to Kumbakonam)",
     "test-q2": "\"The Pancha Bhootha Shiva Tour was planned logically without any rush. As a senior citizen with slight knee pain, I appreciated the slow pace. The VIP darshan tickets were arranged beforehand. The driver was patient and knew the local temple rules very well.\"",
     "test-auth2": "Chennai (Retired Bank Manager)",
@@ -449,7 +578,7 @@ const translations = {
     "foot-hdr-resources": "Devotee Resources",
     "foot-hdr-contact": "Get in Touch",
     "foot-contact-loc": "Mylapore Temple Street, Chennai, Tamil Nadu - 600004",
-    "footer-copyright": "© 2026 Nagalath Yatra. All Rights Reserved. Inspired by vihartours.org. Crafted with 💛 for spiritual pilgrims.",
+    "footer-copyright": "© 2026 Nagalath Dream Vacations. All Rights Reserved. Inspired by vihartours.org. Crafted with 💛 for spiritual pilgrims.",
     "foot-privacy": "Privacy Policy",
     "foot-terms": "Terms of Service"
   },
@@ -644,6 +773,39 @@ const translations = {
     "c6-hl1": "திருமலை திருப்பதி பாலாஜி விரைவு தரிசனம்",
     "c6-hl2": "காளஹஸ்தி ராகு-கேது பரிகார தலம்",
     "c6-hl3": "ஸ்ரீசைலம் மல்லிகார்ஜுனர் ஜோதிர்லிங்கம்",
+    "c7-badge": "சிறப்பு யாத்திரை",
+    "c7-name-img": "ஷீரடி யாத்திரை",
+    "c7-duration": "3 நாட்கள் / 2 இரவுகள்",
+    "c7-title": "ஷீரடி ஆன்மீக யாத்திரை",
+    "c7-summary": "ஸ்ரீ சாய் பாபாவின் அருள் ஆசிகளைப் பெற இராமநாதபுரத்திலிருந்து புறப்படும் பிரத்யேக ஷீரடி ஆன்மீக யாத்திரை. வி.ஐ.பி தரிசனம், தங்குமிடம் மற்றும் உணவு வசதிகளுடன்.",
+    "c7-hl1": "இராமநாதபுரத்திலிருந்து புறப்பாடு",
+    "c7-hl2": "சாய் பாபா தரிசனம் & துனி வழிபாடு",
+    "c7-hl3": "சுத்தமான சைவ உணவு மற்றும் தங்குமிடம்",
+    "filter-north": "வட இந்தியா & தேசியம்",
+    "c8-badge": "இமயமலை புனித யாத்திரை",
+    "c8-name-img": "அமர்நாத் யாத்திரை",
+    "c8-duration": "7 நாட்கள் / 6 இரவுகள்",
+    "c8-title": "அமர்நாத் யாத்திரை & காஷ்மீர்",
+    "c8-summary": "மாதா வைஷ்ணோ தேவி தரிசனம் மற்றும் ஸ்ரீநகர் சுற்றுலாவை உள்ளடக்கிய அமர்நாத் பனிலிங்க குகைக்கான தெய்வீக இமயமலை யாத்திரை.",
+    "c8-hl1": "வைஷ்ணோ தேவி அம்மன் தரிசனம்",
+    "c8-hl2": "வி.ஐ.பி ஹெலிகாப்டர் தரிசன டிக்கெட்",
+    "c8-hl3": "ஹவுஸ்போட் தங்குதல் & குல்மார்க் சுற்றுலா",
+    "c9-badge": "பழமையான பாரம்பரியம்",
+    "c9-name-img": "காசி & அயோத்தி",
+    "c9-duration": "5 நாட்கள் / 4 இரவுகள்",
+    "c9-title": "அயோத்தி, காசி & கயா யாத்திரை",
+    "c9-summary": "அயோத்தி ராமர் கோயில், காசி விஸ்வநாதர் கங்கை ஆரத்தி மற்றும் கயாவில் முன்னோர்களின் பிண்ட தான வழிபாடுகளை உள்ளடக்கிய புனித யாத்திரை.",
+    "c9-hl1": "காசி விஸ்வநாதர் & கங்கை ஆரத்தி",
+    "c9-hl2": "அயோத்தி ஸ்ரீ ராமர் கோயில் தரிசனம்",
+    "c9-hl3": "கயா விஷ்ணு பாதம் பிண்ட தானம்",
+    "c10-badge": "விமானத் தொகுப்பு",
+    "c10-name-img": "ஷீரடி விமான யாத்திரை",
+    "c10-duration": "2 நாட்கள் / 1 இரவு",
+    "c10-title": "ஷீரடி விரைவு விமான யாத்திரை",
+    "c10-summary": "சென்னையிலிருந்து ஷீரடிக்கு விமானம் மூலம் சென்று சாய் பாபாவை தரிசனம் செய்ய உதவும் எளிய மற்றும் சொகுசான விரைவுத் தொகுப்பு.",
+    "c10-hl1": "இருவழி விமான டிக்கெட்டுகள்",
+    "c10-hl2": "ஸ்ரீ சாய் பாபா சமாதி வி.ஐ.பி தரிசனம்",
+    "c10-hl3": "சொகுசான தங்குமிடம் & வாகன வசதி",
     "btn-view-itinerary": "பயண விவரம்",
     "btn-book-circuit": "யாத்திரை முன்பதிவு",
     "sec-senior-sub": "அன்பான கவனிப்பு",
@@ -732,7 +894,7 @@ const translations = {
     "foot-hdr-resources": "பக்தர்களுக்கான தகவல்கள்",
     "foot-hdr-contact": "தொடர்பு கொள்ள",
     "foot-contact-loc": "மயிலாப்பூர் கோயில் தெரு, சென்னை, தமிழ்நாடு - 600004",
-    "footer-copyright": "© 2026 நகலத் யாத்ரா. அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை. vihartours.org இன் தத்துவத்தால் ஈர்க்கப்பட்டது.",
+    "footer-copyright": "© 2026 நகலத் ட்ரீம் வெக்கேஷன்ஸ். அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை. vihartours.org இன் தத்துவத்தால் ஈர்க்கப்பட்டது.",
     "foot-privacy": "தனியுரிமைக் கொள்கை",
     "foot-terms": "பயன்பாட்டு விதிமுறைகள்"
   },
@@ -895,6 +1057,31 @@ const translations = {
     "c6-hl1": "తిరుమల తిరుపతి బాలాజీ శీఘ్ర దర్శనం",
     "c6-hl2": "శ్రీకాళహస్తి రాహు కేతు పూజా క్షేత్రం",
     "c6-hl3": "శ్రీశైల మల్లికార్జున స్వామి జ్యోతిర్లింగం",
+    "filter-north": "ఉత్తర భారతదేశం & జాతీయం",
+    "c8-badge": "హిమాలయ యాత్ర",
+    "c8-name-img": "అమర్ నాథ్ యాత్ర",
+    "c8-duration": "7 రోజులు / 6 రాత్రులు",
+    "c8-title": "అమర్ నాథ్ యాత్ర & కాశ్మీర్",
+    "c8-summary": "వైష్ణో దేవి అమ్మవారి దర్శనం, శ్రీనగర్ పర్యటన మరియు అమర్ నాథ్ పవిత్ర మంచు లింగ దర్శనంతో కూడిన హిమాలయ యాత్ర.",
+    "c8-hl1": "వైష్ణో దేవి అమ్మవారి దర్శనం",
+    "c8-hl2": "అమర్ నాథ్ గుహ వి.ఐ.పి హెలికాప్టర్ దర్శనం",
+    "c8-hl3": "హౌస్ బోట్ వసతి & గుల్మార్గ్ పర్యటన",
+    "c9-badge": "ఆధ్యాత్మిక వారసత్వం",
+    "c9-name-img": "కాశీ & అయోధ్య",
+    "c9-duration": "5 రోజులు / 4 రాత్రులు",
+    "c9-title": "అయోధ్య, కాశీ & గయ యాత్ర",
+    "c9-summary": "అయోధ్య రాముని జన్మస్థలం, కాశీ విశ్వనాథుని ఆలయం మరియు గయలో పితృ కర్మలతో కూడిన అత్యంత పవిత్రమైన యాత్ర.",
+    "c9-hl1": "కాశీ విశ్వనాథుడు & గంగా హారతి",
+    "c9-hl2": "అయోధ్య శ్రీ రామ మందిర దర్శనం",
+    "c9-hl3": "గయ విష్ణు పాదం పితృ తర్పణాలు",
+    "c10-badge": "విమాన ప్రయాణం",
+    "c10-name-img": "షీర్డీ విమాన యాత్ర",
+    "c10-duration": "2 రోజులు / 1 రాత్రి",
+    "c10-title": "షీర్డీ శీఘ్ర విమాన యాత్ర",
+    "c10-summary": "చెన్నై నుండి షీర్డీకి విమానం ద్వారా వెళ్లి సాయి బాబాను దర్శించుకునే సౌకర్యవంతమైన శీఘ్ర పర్యటన.",
+    "c10-hl1": "విమాన టిక్కెట్లు (రాను-పోను)",
+    "c10-hl2": "సాయి బాబా సమాధి మందిర వి.ఐ.పి దర్శనం",
+    "c10-hl3": "మంచి వసతి & ఏసీ వాహనం",
     "btn-view-itinerary": "యాత్ర ప్రణాళిక",
     "btn-book-circuit": "యాత్ర బుకింగ్",
     "sec-senior-sub": "ఆత్మీయ సంరక్షణ",
@@ -983,7 +1170,7 @@ const translations = {
     "foot-hdr-resources": "ఆధ్యాత్మిక వనరులు",
     "foot-hdr-contact": "సంప్రదించండి",
     "foot-contact-loc": "మైలాపూర్ ఆలయ వీధి, చెన్నై, తమిళనాడు - 600004",
-    "footer-copyright": "© 2026 నగలత్ యాత్ర. అన్ని హక్కులూ ప్రత్యేకించబడినవి. vihartours.org స్ఫూర్తితో సృష్టించబడింది.",
+    "footer-copyright": "© 2026 నగలత్ డ్రీమ్ వెకేషన్స్. అన్ని హక్కులూ ప్రత్యేకించబడినవి. vihartours.org స్ఫూర్తితో సృష్టించబడింది.",
     "foot-privacy": "గోప్యతా విధానం",
     "foot-terms": "నిబంధనలు & నిబంధనలు"
   },
@@ -1145,6 +1332,31 @@ const translations = {
     "c6-hl1": "ತಿರುಮಲ ತಿರುಪತಿ ಬಾಲಾಜಿ ದರ್ಶನ ಟಿಕೆಟ್ ನೆರವು",
     "c6-hl2": "ಶ್ರೀಕಾಳಹಸ್ತಿ ರಾಹು ಕೇತು ದೋಷ ನಿವಾರಣೆ ಪೂಜೆ",
     "c6-hl3": "ಶ್ರೀಶೈಲ ಮಲ್ಲಿಕಾರ್ಜುನ ಸ್ವಾಮಿ ಜ್ಯೋತಿರ್ಲಿಂಗ",
+    "filter-north": "ಉತ್ತರ ಭಾರತ ಮತ್ತು ರಾಷ್ಟ್ರೀಯ",
+    "c8-badge": "ಹಿಮಾಲಯದ ಪವಿತ್ರ ಯಾತ್ರೆ",
+    "c8-name-img": "ಅಮರನಾಥ ಯಾತ್ರೆ",
+    "c8-duration": "7 ದಿನಗಳು / 6 ರಾತ್ರಿಗಳು",
+    "c8-title": "ಅಮರನಾಥ ಯಾತ್ರೆ ಮತ್ತು ಕಾಶ್ಮೀರ",
+    "c8-summary": "ವೈಷ್ಣೋದೇವಿ ದರ್ಶನ ಮತ್ತು ಶ್ರೀನಗರ ಪ್ರವಾಸದೊಂದಿಗೆ ಅಮರನಾಥದ ಹಿಮಲಿಂಗದ ಪವಿತ್ರ ದರ್ಶನ ನೀಡುವ ಹಿಮಾಲಯದ ದಿವ್ಯ ಯಾತ್ರೆ.",
+    "c8-hl1": "ವೈಷ್ಣೋದೇವಿ ದೇವಸ್ಥಾನ ದರ್ಶನ",
+    "c8-hl2": "ಅಮರನಾಥ ಗುಹೆ ವಿ.ಐ.ಪಿ ಹೆಲಿಕಾಪ್ಟರ್ ದರ್ಶನ",
+    "c8-hl3": "ಹೌಸ್‌ಬೋಟ್ ವಾಸ್ತವ್ಯ ಮತ್ತು ಗುಲ್ಮಾರ್ಗ್ ಪ್ರವಾಸ",
+    "c9-badge": "ಆಧ್ಯಾತ್ಮಿಕ ಪರಂಪರೆ",
+    "c9-name-img": "ಕಾಶಿ ಮತ್ತು ಅಯೋಧ್ಯೆ",
+    "c9-duration": "5 ದಿನಗಳು / 4 ರಾತ್ರಿಗಳು",
+    "c9-title": "ಅಯೋಧ್ಯೆ, ಕಾಶಿ ಮತ್ತು ಗಯಾ ಯಾತ್ರೆ",
+    "c9-summary": "ಅಯೋಧ್ಯೆಯ ರಾಮ ಜನ್ಮಭೂಮಿ, ಕಾಶಿಯ ಗಂಗา ಆರತಿ ಮತ್ತು ಗಯಾದಲ್ಲಿ ಪಿತೃ ತರ್ಪಣ ಕಾರ್ಯಗಳನ್ನು ಒಳಗೊಂಡ ಪವಿತ್ರ ಯಾತ್ರೆ.",
+    "c9-hl1": "ಕಾಶಿ ವಿಶ್ವನಾಥ ಮತ್ತು ಗಂಗಾ ಆರತಿ",
+    "c9-hl2": "ಅಯೋಧ್ಯೆ ಶ್ರೀ ರಾಮ ಮಂದಿರ ದರ್ಶನ",
+    "c9-hl3": "ಗಯಾ ವಿಷ್ಣುಪಾದ ಪಿತೃ ಕಾರ್ಯಗಳು",
+    "c10-badge": "ವಿಮಾನ ಪ್ಯಾಕೇಜ್",
+    "c10-name-img": "ಶಿರಡಿ ವಿಮಾನ ಯಾತ್ರೆ",
+    "c10-duration": "2 ದಿನಗಳು / 1 ರಾತ್ರಿ",
+    "c10-title": "ಶಿರಡಿ ಶೀಘ್ರ ವಿಮಾನ ಯಾತ್ರೆ",
+    "c10-summary": "ಚೆನ್ನೈನಿಂದ ಶಿರಡಿಗೆ ವಿಮಾನದ ಮೂಲಕ ಹೋಗಿ ಸಾಯಿ ಬಾಬಾ ಅವರ ದರ್ಶನ ಪಡೆಯುವ ಅತ್ಯಂತ ಸುಲಭ ಮತ್ತು ಆರಾಮದಾಯಕ ಯಾತ್ರೆ.",
+    "c10-hl1": "ವಿಮಾನ ಟಿಕೆಟ್‌ಗಳು (ರಾಷ್ಟ್ರೀಯ)",
+    "c10-hl2": "ಸಾಯಿ ಬಾಬา ಸಮಾಧಿ ಮಂದಿರ ವಿ.ಐ.ಪಿ ದರ್ಶನ",
+    "c10-hl3": "ಸ್ವಚ್ಛ ಹೋಟೆಲ್ ವಾಸ್ತವ್ಯ ಮತ್ತು ಸಾರಿಗೆ",
     "btn-view-itinerary": "ಯಾತ್ರಾ ಪ್ರಣಾಳಿಕೆ",
     "btn-book-circuit": "ಯಾತ್ರೆ ಬುಕಿಂಗ್",
     "sec-senior-sub": "ಆತ್ಮೀಯ ಕಾಳಜಿ",
@@ -1233,7 +1445,7 @@ const translations = {
     "foot-hdr-resources": "ಭಕ್ತರ ನೆರವು",
     "foot-hdr-contact": "ಸಂಪರ್ಕಿಸಿ",
     "foot-contact-loc": "ಮೈಲಾಪುರ್ ದೇವಸ್ಥಾನ ರಸ್ತೆ, ಚೆನ್ನೈ, ತಮಿಳುನಾಡು - 600004",
-    "footer-copyright": "© 2026 ನಗಲತ್ ಯಾತ್ರಾ. ಎಲ್ಲಾ ಹಕ್ಕುಗಳನ್ನು ಕಾಯ್ದಿರಿಸಲಾಗಿದೆ. vihartours.org ತತ್ತ್ವದಿಂದ ಪ್ರೇರಿತವಾಗಿದೆ.",
+    "footer-copyright": "© 2026 ನಗಲತ್ ಡ್ರೀಮ್ ವೆಕೇಷನ್ಸ್. ಎಲ್ಲಾ ಹಕ್ಕುಗಳನ್ನು ಕಾಯ್ದಿರಿಸಲಾಗಿದೆ. vihartours.org ತತ್ತ್ವದಿಂದ ಪ್ರೇರಿತವಾಗಿದೆ.",
     "foot-privacy": "ಗೌಪ್ಯತಾ ನೀತಿ",
     "foot-terms": "ನಿಯಮಗಳು ಮತ್ತು ನಿಬಂಧನೆಗಳು"
   },
@@ -1387,6 +1599,31 @@ const translations = {
     "c6-hl1": "തിരുമല തിരുപ്പതി ബാലാജി ദർശന ടിക്കറ്റ് സഹായം",
     "c6-hl2": "ശ്രീകാളഹസ്തി രാഹുകേതു ദോഷ പരിഹാര പൂജ",
     "c6-hl3": "ശ്രീശൈലം മല്ലികാർജ്ജുന ജ്യോതിർലിംഗം",
+    "filter-north": "ഉത്തര ഭാരത തീർത്ഥാടനം",
+    "c8-badge": "ഹിമാലയൻ പുണ്യയാത്ര",
+    "c8-name-img": "അമർനാഥ് യാത്ര",
+    "c8-duration": "7 ദിവസം / 6 രാത്രികൾ",
+    "c8-title": "അമർനാഥ് യാത്ര & കാശ്മീർ",
+    "c8-summary": "വൈഷ്ണോ ദേവി ദർശനം, ശ്രീനഗർ പര്യടനം എന്നിവയോടൊപ്പം അമർനാഥിലെ പവിത്രമായ മഞ്ഞുലിംഗ ദർശനവുമുള്ള ഹിമാലയൻ യാത്ര.",
+    "c8-hl1": "വൈഷ്ണോ ദേവി അമ്മൻ ദർശനം",
+    "c8-hl2": "അമർനാഥ് ഗുഹ വി.ഐ.പി ഹെലികോപ്റ്റർ ദർശനം",
+    "c8-hl3": "ഹൗസ് ബോട്ട് താമസം & ഗുൽമാർഗ് യാത്ര",
+    "c9-badge": "ആത്മീയ പൈതൃകം",
+    "c9-name-img": "കാശിയും അയോധ്യയും",
+    "c9-duration": "5 ദിവസം / 4 രാത്രികൾ",
+    "c9-title": "അയോധ്യ, കാശി & ഗയ തീർത്ഥാടനം",
+    "c9-summary": "ശ്രീരാമന്റെ ജന്മസ്ഥലമായ അയോധ്യ, കാശി വിശ്വനാഥ ക്ഷേത്രം, ഗയയിലെ പിതൃതർപ്പണം എന്നിവ ഉൾപ്പെടുന്ന പുണ്യയാത്ര.",
+    "c9-hl1": "കാശി വിശ്വനാഥനും ഗംഗാ ആരതിയും",
+    "c9-hl2": "അയോധ്യ ശ്രീരാമ ക്ഷേത്ര ദർശനം",
+    "c9-hl3": "ഗയ വിഷ്ണുപാദം പിതൃതർപ്പണം",
+    "c10-badge": "വിമാന പാക്കേജ്",
+    "c10-name-img": "ഷിർദ്ദി ഫ്ലൈറ്റ് യാത്ര",
+    "c10-duration": "2 ദിവസം / 1 രാത്രി",
+    "c10-title": "ഷിർദ്ദി ശീഘ്ര ഫ്ലൈറ്റ് യാത്ര",
+    "c10-summary": "ചെന്നൈയിൽ നിന്നും ഷിർദ്ദിയിലേക്ക് വിമാനം വഴി വേഗത്തിലും എളുപ്പത്തിലും പോയി സായിബാബയെ ദർശിക്കാനുള്ള പാക്കേജ്.",
+    "c10-hl1": "ഇരുവശത്തേക്കുമുള്ള ഫ്ലൈറ്റ് ടിക്കറ്റുകൾ",
+    "c10-hl2": "സായിബാബ സമാധി മന്ദിർ വി.ഐ.പി ദർശനം",
+    "c10-hl3": "മികച്ച താമസവും ഏസി വാഹനവും",
     "btn-view-itinerary": "യാത്രാപദ്ധതി കാണുക",
     "btn-book-circuit": "യാത്ര ബുക്ക് ചെയ്യുക",
     "sec-senior-sub": "മുതിർന്നവരോടുള്ള കരുതൽ",
@@ -1475,7 +1712,7 @@ const translations = {
     "foot-hdr-resources": "ആത്മീയ വിഭവങ്ങൾ",
     "foot-hdr-contact": "ബന്ധപ്പെടുക",
     "foot-contact-loc": "മൈലാപ്പൂർ ടെമ്പിൾ റോഡ്, ചെന്നൈ, തമിഴ്‌നാട് - 600004",
-    "footer-copyright": "© 2026 നഗലത് യാത്ര. എല്ലാ അവകാശങ്ങളും നിക്ഷിപ്തം. vihartours.org തത്ത്വങ്ങളാൽ പ്രചോദിതം.",
+    "footer-copyright": "© 2026 നഗലത് ഡ്രീം വെക്കേഷൻസ്. എല്ലാ അവകാശങ്ങളും നിക്ഷിപ്തം. vihartours.org തത്ത്വങ്ങളാൽ പ്രചോദിതം.",
     "foot-privacy": "സ്വകാര്യതാ നയം",
     "foot-terms": "നിബന്ധനകളും വ്യവസ്ഥകളും"
   },
@@ -1629,6 +1866,31 @@ const translations = {
     "c6-hl1": "तिरुमला तिरुपति बालाजी शघ्र दर्शन सहायता",
     "c6-hl2": "श्रीकालाहस्ती राहु केतु निवारण पूजा",
     "c6-hl3": "श्रीशैलम मल्लिकार्जुन स्वामी ज्योतिर्लिंग",
+    "filter-north": "उत्तर भारत और राष्ट्रीय",
+    "c8-badge": "हिमालयी पावन यात्रा",
+    "c8-name-img": "अमरनाथ यात्रा",
+    "c8-duration": "7 दिन / 6 रात",
+    "c8-title": "अमरनाथ यात्रा और कश्मीर",
+    "c8-summary": "माता वैष्णो देवी दर्शन,  श्रीनगर भ्रमण और पवित्र अमरनाथ गुफा के बर्फ लिंग दर्शन की दिव्य हिमालयी यात्रा।",
+    "c8-hl1": "वैष्णो देवी मंदिर दर्शन",
+    "c8-hl2": "अमरनाथ गुफा वीआईपी हेलीकॉप्टर दर्शन",
+    "c8-hl3": "हाउस बोट स्टे और गुलमर्ग टूर",
+    "c9-badge": "आध्यात्मिक धरोहर",
+    "c9-name-img": "काशी और अयोध्या",
+    "c9-duration": "5 दिन / 4 रात",
+    "c9-title": "अयोध्या, काशी और गया यात्रा",
+    "c9-summary": "अयोध्या राम जन्मभूमि दर्शन, काशी गंगा आरती और गया में पिंडदान पितृ तर्पण की पवित्र पावन यात्रा।",
+    "c9-hl1": "काशी विश्वनाथ और गंगा आरती",
+    "c9-hl2": "अयोध्या श्री राम मंदिर दर्शन",
+    "c9-hl3": "गया विष्णुपद पितृ श्राद्ध कर्म",
+    "c10-badge": "हवाई यात्रा पैकेज",
+    "c10-name-img": "शिरडी हवाई यात्रा",
+    "c10-duration": "2 दिन / 1 रात",
+    "c10-title": "शिरडी त्वरित हवाई यात्रा",
+    "c10-summary": "चेन्नई से शिरडी तक हवाई मार्ग से श्री साईं बाबा के दर्शन की आरामदायक और त्वरित तीर्थयात्रा।",
+    "c10-hl1": "आने-जाने की हवाई टिकटें",
+    "c10-hl2": "साईं बाबा समाधि मंदिर वीआईपी दर्शन",
+    "c10-hl3": "उत्कृष्ट होटल आवास और वाहन",
     "btn-view-itinerary": "यात्रा विवरण",
     "btn-book-circuit": "यात्रा बुकिंग",
     "sec-senior-sub": "विशेष देखभाल",
@@ -1717,7 +1979,7 @@ const translations = {
     "foot-hdr-resources": "श्रद्धालु संसाधन",
     "foot-hdr-contact": "संपर्क करें",
     "foot-contact-loc": "मायलापुर मंदिर मार्ग, चेन्नई, तमिलनाडु - 600004",
-    "footer-copyright": "© 2026 नगलथ यात्रा। सर्वाधिकार सुरक्षित। vihartours.org से प्रेरित।",
+    "footer-copyright": "© 2026 नगलथ ड्रीम वेकेशन्स। सर्वाधिकार सुरक्षित। vihartours.org से प्रेरित।",
     "foot-privacy": "गोपनीयता नीति",
     "foot-terms": "नियम व शर्तें"
   }
@@ -2123,7 +2385,7 @@ function initPlannerWizard() {
 
   btnWhatsapp.addEventListener("click", () => {
     const msg = buildWhatsappMessage();
-    const phone = "919840012345";
+    const phone = "919942620101";
     const waUrl = `https://wa.me/${phone}?text=${encodeURIComponent(msg)}`;
     window.open(waUrl, "_blank");
   });
@@ -2409,6 +2671,17 @@ function initCircuitsFilter() {
     const durationTxt = lang === "ta" ? "காலம்" : lang === "te" ? "వ్యవధి" : lang === "kn" ? "ಅವಧಿ" : lang === "ml" ? "കാലാവധി" : lang === "hi" ? "अवधि" : "Duration";
     const coveringTxt = lang === "ta" ? "மாநிலங்கள்" : lang === "te" ? "రాష్ట్రాలు" : lang === "kn" ? "ರಾಜ್ಯಗಳು" : lang === "ml" ? "ഉൾപ്പെടുന്നവ" : lang === "hi" ? "कवर राज्य" : "Covering";
 
+    const downloadPdfTxt = lang === "ta" ? "PDF பதிவிறக்கம்" : lang === "te" ? "PDF డౌన్‌లోడ్" : lang === "kn" ? "PDF ಡೌನ್‌ಲೋಡ್" : lang === "ml" ? "PDF ഡൗൺലോഡ്" : lang === "hi" ? "पीडीएफ डाउनलोड" : "Download PDF Itinerary";
+    
+    let pdfBtnHTML = "";
+    if (data.pdf) {
+      pdfBtnHTML = `
+        <a href="${data.pdf}" target="_blank" class="btn btn-pdf" style="text-decoration: none; display: inline-flex; align-items: center; gap: 8px; justify-content: center;">
+          <i class="fa-solid fa-file-pdf"></i> ${downloadPdfTxt}
+        </a>
+      `;
+    }
+
     placeholder.innerHTML = `
       <div class="modal-itinerary-header">
         <h2>${data.title}</h2>
@@ -2422,6 +2695,7 @@ function initCircuitsFilter() {
       </div>
       <div class="modal-footer-cta">
         <button class="btn btn-outline btn-close-itinerary">${closeBtnTxt}</button>
+        ${pdfBtnHTML}
         <button class="btn btn-primary btn-choose-itinerary">${chooseRouteTxt}</button>
       </div>
     `;

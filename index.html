@@ -45,14 +45,16 @@
           <path d="M20 44 V39 C20 37 28 37 28 39 V44 Z" fill="var(--bg-card)"/>
           <rect x="8" y="44" width="32" height="2" rx="0.5" fill="url(#gopuram-grad)"/>
         </svg>
-        <span class="logo-text">Nagalath Yatra</span>
+        <span class="logo-text-wrapper">
+          <span class="logo-text-main">Nagalath</span>
+          <span class="logo-text-sub">Dream Vacations</span>
+        </span>
       </a>
       
       <nav class="nav-menu">
         <a href="#circuits" class="nav-link" data-i18n="nav-circuits">Sacred Circuits</a>
         <a href="#packages" class="nav-link" data-i18n="nav-packages">Packages</a>
         <a href="#planner" class="nav-link" data-i18n="nav-planner">Yatra Planner</a>
-        <a href="#senior-care" class="nav-link" data-i18n="nav-senior-care">Senior Care</a>
         <a href="#temple-guide" class="nav-link" data-i18n="nav-temple-guide">Temple Guide</a>
         <a href="#faq" class="nav-link" data-i18n="nav-faqs">FAQs</a>
       </nav>
@@ -90,7 +92,6 @@
       <a href="#circuits" class="mobile-link" data-i18n="nav-circuits">Sacred Circuits</a>
       <a href="#packages" class="mobile-link" data-i18n="nav-packages">Packages</a>
       <a href="#planner" class="mobile-link" data-i18n="nav-planner">Yatra Planner</a>
-      <a href="#senior-care" class="mobile-link" data-i18n="nav-senior-care">Senior Care</a>
       <a href="#temple-guide" class="mobile-link" data-i18n="nav-temple-guide">Temple Guide</a>
       <a href="#faq" class="mobile-link" data-i18n="nav-faqs">FAQs</a>
       <a href="#planner" class="btn btn-primary mobile-btn" data-i18n="nav-plan-now">Plan Now</a>
@@ -535,6 +536,7 @@
       </div>
     </section>
 
+    
     <!-- Sacred Circuits Section -->
     <section id="circuits" class="circuits-section">
       <div class="container">
@@ -552,6 +554,7 @@
           <button class="filter-btn" data-filter="kerala" data-i18n="filter-kl">Kerala</button>
           <button class="filter-btn" data-filter="karnataka" data-i18n="filter-ka">Karnataka</button>
           <button class="filter-btn" data-filter="andhra" data-i18n="filter-ap">Andhra Pradesh</button>
+          <button class="filter-btn" data-filter="northindia" data-i18n="filter-north">North India</button>
         </div>
 
         <!-- Circuits Grid -->
@@ -691,6 +694,100 @@
               <div class="circuit-card-footer">
                 <button class="btn btn-outline btn-view-details" data-circuit="andhra" data-i18n="btn-view-itinerary">View Itinerary</button>
                 <button class="btn btn-primary btn-inquire-circuit" data-circuit-name="Tirupati Balaji & Srisailam Tour" data-i18n="btn-book-circuit">Book Circuit</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Circuit 7: Shirdi Spiritual Tour (Featured) -->
+          <div class="circuit-card featured" data-region="tamilnadu">
+            <div class="circuit-badge" data-i18n="c7-badge">Featured Tour</div>
+            <div class="circuit-image-placeholder" style="background-image: url('shirdi_spiritual_tour.png'); background-size: cover; background-position: center; min-height: 200px;">
+              <div class="image-overlay-text" data-i18n="c7-name-img">Shirdi Tour</div>
+            </div>
+            <div class="circuit-info">
+              <span class="circuit-duration"><i class="fa-regular fa-clock"></i> <span data-i18n="c7-duration">3 Days / 2 Nights</span></span>
+              <h3 class="circuit-name" data-i18n="c7-title">Shirdi Spiritual Tour</h3>
+              <p class="circuit-summary" data-i18n="c7-summary">Seek blessings of Sri Sai Baba. A special customized yatra departing from Ramanathapuram with priority darshan, comfortable stays, and complete care.</p>
+              <ul class="circuit-highlights">
+                <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="c7-hl1">Departure from Ramanathapuram</span></li>
+                <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="c7-hl2">Priority Darshan & Dhuni Visit</span></li>
+                <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="c7-hl3">Hygienic Stay & Food Included</span></li>
+              </ul>
+              <div class="circuit-card-footer">
+                <button class="btn btn-outline btn-view-details" data-circuit="shirdi" data-i18n="btn-view-itinerary">View Itinerary</button>
+                <button class="btn btn-primary btn-inquire-circuit" data-circuit-name="Shirdi Spiritual Tour" data-i18n="btn-book-circuit">Book Circuit</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Circuit 8: Amarnath Yatra (6N/7D) -->
+          <div class="circuit-card" data-region="northindia">
+            <div class="circuit-badge" data-i18n="c8-badge">Himalayan Sacred</div>
+            <div class="circuit-image-placeholder">
+              <i class="fa-solid fa-snowflake circ-icon"></i>
+              <div class="image-overlay-text" data-i18n="c8-name-img">Amarnath Yatra</div>
+            </div>
+            <div class="circuit-info">
+              <span class="circuit-duration"><i class="fa-regular fa-clock"></i> <span data-i18n="c8-duration">7 Days / 6 Nights</span></span>
+              <h3 class="circuit-name" data-i18n="c8-title">Amarnath Yatra & Kashmir</h3>
+              <p class="circuit-summary" data-i18n="c8-summary">A divine Himalayan pilgrimage to the holy Amarnath Cave ice lingam, combined with Vaishno Devi Darshan and Srinagar sightseeing.</p>
+              <ul class="circuit-highlights">
+                <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="c8-hl1">Vaishno Devi Temple Darshan</span></li>
+                <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="c8-hl2">Amarnath Cave VIP Helicopter Entry</span></li>
+                <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="c8-hl3">Houseboat Stay & Gulmarg Tour</span></li>
+              </ul>
+              <div class="circuit-card-footer flex-footer">
+                <button class="btn btn-outline btn-view-details" data-circuit="amarnath" data-i18n="btn-view-itinerary">View Itinerary</button>
+                <a href="assets/Amarnath Package 6 Night 7 Days.pdf" target="_blank" class="btn btn-pdf-card" title="Download PDF Itinerary"><i class="fa-solid fa-file-pdf"></i></a>
+                <button class="btn btn-primary btn-inquire-circuit" data-circuit-name="Amarnath Yatra & Kashmir" data-i18n="btn-book-circuit">Book Circuit</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Circuit 9: Kasi, Ayodhya & BodhGaya (4N/5D) -->
+          <div class="circuit-card" data-region="northindia">
+            <div class="circuit-badge" data-i18n="c9-badge">Heritage Pilgrimage</div>
+            <div class="circuit-image-placeholder">
+              <i class="fa-solid fa-gopuram circ-icon"></i>
+              <div class="image-overlay-text" data-i18n="c9-name-img">Kasi & Ayodhya</div>
+            </div>
+            <div class="circuit-info">
+              <span class="circuit-duration"><i class="fa-regular fa-clock"></i> <span data-i18n="c9-duration">5 Days / 4 Nights</span></span>
+              <h3 class="circuit-name" data-i18n="c9-title">Ayodhya, Kasi & Bodhgaya Yatra</h3>
+              <p class="circuit-summary" data-i18n="c9-summary">Embark on a sacred journey covering Lord Rama's birthplace in Ayodhya, the ancient ghats of Varanasi, and the holy site of Gaya.</p>
+              <ul class="circuit-highlights">
+                <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="c9-hl1">Kashi Vishwanath & Ganga Aarti</span></li>
+                <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="c9-hl2">Ayodhya Ram Mandir Darshan</span></li>
+                <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="c9-hl3">Gaya Pind Danam Ancestral Rites</span></li>
+              </ul>
+              <div class="circuit-card-footer flex-footer">
+                <button class="btn btn-outline btn-view-details" data-circuit="kasi_ayodhya" data-i18n="btn-view-itinerary">View Itinerary</button>
+                <a href="assets/Kasi & ayodhya 4N 5D MAA TO PAT 2026.pdf" target="_blank" class="btn btn-pdf-card" title="Download PDF Itinerary"><i class="fa-solid fa-file-pdf"></i></a>
+                <button class="btn btn-primary btn-inquire-circuit" data-circuit-name="Ayodhya Kasi Bodhgaya Yatra" data-i18n="btn-book-circuit">Book Circuit</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Circuit 10: Shirdi Flight Package (1N/2D) -->
+          <div class="circuit-card" data-region="tamilnadu northindia">
+            <div class="circuit-badge" data-i18n="c10-badge">Flight Package</div>
+            <div class="circuit-image-placeholder">
+              <i class="fa-solid fa-plane-departure circ-icon"></i>
+              <div class="image-overlay-text" data-i18n="c10-name-img">Shirdi Flight Tour</div>
+            </div>
+            <div class="circuit-info">
+              <span class="circuit-duration"><i class="fa-regular fa-clock"></i> <span data-i18n="c10-duration">2 Days / 1 Night</span></span>
+              <h3 class="circuit-name" data-i18n="c10-title">Shirdi Quick Flight Yatra</h3>
+              <p class="circuit-summary" data-i18n="c10-summary">A convenient and quick flight package from Chennai to seek blessings of Sri Sai Baba at Shirdi with premium accommodation.</p>
+              <ul class="circuit-highlights">
+                <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="c10-hl1">Two-Way Flight Tickets Included</span></li>
+                <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="c10-hl2">VIP Darshan at Sai Baba Temple</span></li>
+                <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="c10-hl3">Clean Stays & AC Transfers</span></li>
+              </ul>
+              <div class="circuit-card-footer flex-footer">
+                <button class="btn btn-outline btn-view-details" data-circuit="shirdi_flight" data-i18n="btn-view-itinerary">View Itinerary</button>
+                <a href="assets/Shirdi 1N 2D.pdf" target="_blank" class="btn btn-pdf-card" title="Download PDF Itinerary"><i class="fa-solid fa-file-pdf"></i></a>
+                <button class="btn btn-primary btn-inquire-circuit" data-circuit-name="Shirdi Quick Flight Yatra" data-i18n="btn-book-circuit">Book Circuit</button>
               </div>
             </div>
           </div>
@@ -1123,7 +1220,10 @@
             <path d="M20 44 V39 C20 37 28 37 28 39 V44 Z" fill="var(--bg-card)"/>
             <rect x="8" y="44" width="32" height="2" rx="0.5" fill="url(#gopuram-grad-footer)"/>
           </svg>
-          <span class="logo-text">Nagalath Yatra</span>
+          <span class="logo-text-wrapper">
+            <span class="logo-text-main">Nagalath</span>
+            <span class="logo-text-sub">Dream Vacations</span>
+          </span>
         </a>
         <p class="footer-desc" data-i18n="footer-desc">Curating purposeful, slow-paced, and authentic spiritual pilgrimage routes across South India. A dedication to comfort, tradition, and divine exploration.</p>
         <div class="social-links">
@@ -1158,8 +1258,8 @@
       <div class="footer-col contact-col">
         <h4 data-i18n="foot-hdr-contact">Get in Touch</h4>
         <p><i class="fa-solid fa-location-dot"></i> <span data-i18n="foot-contact-loc">Mylapore Temple Street, Chennai, Tamil Nadu - 600004</span></p>
-        <p><i class="fa-solid fa-phone"></i> +91 98400 12345</p>
-        <p><i class="fa-solid fa-envelope"></i> contact@nagalathyatra.in</p>
+        <p><i class="fa-solid fa-phone"></i> +91 9942620101</p>
+        <p><i class="fa-solid fa-envelope"></i> info@nagalathdreamvacations.com</p>
         <div class="lang-selector-box">
           <i class="fa-solid fa-language"></i>
           <select class="lang-selector" aria-label="Select Language">
@@ -1176,7 +1276,7 @@
 
     <div class="footer-bottom text-center">
       <div class="container footer-bottom-flex">
-        <p data-i18n="footer-copyright">&copy; 2026 Nagalath Yatra. All Rights Reserved. Inspired by vihartours.org. Crafted with 💛 for spiritual pilgrims.</p>
+        <p data-i18n="footer-copyright">&copy; 2026 Nagalath Dream Vacations. All Rights Reserved. Inspired by vihartours.org. Crafted with 💛 for spiritual pilgrims.</p>
         <div class="footer-privacy">
           <a href="#" data-i18n="foot-privacy">Privacy Policy</a>
           <a href="#" data-i18n="foot-terms">Terms of Service</a>
@@ -1186,7 +1286,7 @@
   </footer>
 
   <!-- Floating WhatsApp Bubble -->
-  <a href="https://wa.me/919840012345?text=Hello%21+I+am+interested+in+planning+a+South+Indian+pilgrimage+with+Nagalath+Yatra." class="whatsapp-bubble" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">
+  <a href="https://wa.me/919942620101?text=Hello%21+I+am+interested+in+planning+a+pilgrimage+with+Nagalath+Dream+Vacations." class="whatsapp-bubble" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">
     <i class="fa-brands fa-whatsapp"></i>
     <span class="whatsapp-badge">Chat Live</span>
   </a>
